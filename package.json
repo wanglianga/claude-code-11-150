@@ -1,0 +1,30 @@
+{
+  "name": "cell-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "浏览器元胞自动机工作台：React 控制 + TypeScript 规则核心 + Canvas 像素视图 + IndexedDB 存储",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "verify": "tsx scripts/verify-core.ts",
+    "smoke:dom": "node --import tsx scripts/dom-smoke.tsx",
+    "check": "npm run build && npm run verify && npm run smoke:dom"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.1.0",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

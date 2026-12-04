@@ -1,0 +1,11 @@
+services:
+  cell-workbench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cell-workbench:1.0.0
+    container_name: cell-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    # 纯前端应用，所有工程数据保存在浏览器 IndexedDB / 导出的 JSON 中，无需挂载卷或后端。
